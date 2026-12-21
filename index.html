@@ -2,30 +2,41 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jaipur Chai Festival</title>
+
   <style>
-    body {
-      font-family: Arial, sans-serif;
-      text-align: center;
-      background: #fff8ed;
-      color: #56351e;
-      padding: 40px 15px;
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
     }
-    h1 { color: #a65b28; }
+
+    body {
+      background: #fff8ed;
+      font-family: Arial, sans-serif;
+    }
+
+    .homepage {
+      width: 100%;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .homepage img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
   </style>
 </head>
+
 <body>
-  <img src="logo.png"
-     alt="Jaipur Chai Festival Logo"
-     style="width:180px; height:auto;">
-  <h1>☕ Jaipur Chai Festival</h1>
-  <h2>Welcome!</h2>
-  <p>Welcome to the Jaipur Chai Festival website.</p>
-  <p>Celebrating chai, culture and community.</p>
-  <h3>Event Information</h3>
-  <p>More details coming soon.</p>
-  <h3>Contact</h3>
-  <p>Contact information coming soon.</p>
+  <main class="homepage">
+    <img src="homepage.jpg"
+         alt="Jaipur Chai Festival Homepage">
+  </main>
 </body>
 </html>
